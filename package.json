@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": ">=20"
+    "node": ">=22.22.3"
   },
   "scripts": {
     "build": "npm --prefix homepilot-client ci && npm --prefix homepilot-client run build && npm --prefix homepilot-server ci && npm --prefix homepilot-server run build",
